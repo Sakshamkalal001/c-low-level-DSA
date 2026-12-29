@@ -1,0 +1,17 @@
+//example of conditional operator
+//Vote eligibility
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int age = 20;
+
+    if (age >= 18) {
+        cout << "You can vote";
+    } else {
+        cout << "You cannot vote";
+    }
+
+    return 0;
+}
